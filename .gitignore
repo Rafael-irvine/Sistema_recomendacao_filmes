@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# Ambiente / Poetry
+.venv/
+.python-version
+
+# Variáveis de ambiente
+.env
+
+# Dados e artefatos de modelo (gerados pelos scripts, não versionados)
+data/*
+!data/.gitkeep
+models/*
+!models/.gitkeep
+*.joblib
+tests/test_models/
+tests/test_recommender.db
+
+# Banco local (dev/testes)
+*.db
+*.db-journal
+
+# Cobertura de testes
+.coverage
+htmlcov/
+
+# IDE / OS / tooling local
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
